@@ -28,7 +28,19 @@ _**TODO**_
 
 ### The data slots >= 4 are used for displaying all the various other items on the page.
 There are 4 types of items that can be generated.
-* Item ID 0: A information box in the left sidebar
-* Item ID 1: A message box in the main content section
-* Item ID 2: A friend box in the main content section
-* Item ID 3: A line with text in the main content section
+* Type 0: A information box in the left sidebar
+* Type 1: A message box in the main content section
+* Type 2: A friend box in the main content section
+* Type 3: A line with text in the main content section
+
+***
+```
+BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
+PushScaleformMovieMethodParameterInt(4)
+PushScaleformMovieMethodParameterInt(0) --item type as specified above
+PushScaleformMovieMethodParameterString("Family") -- Title
+PushScaleformMovieMethodParameterString("No family on Lifeinvader") -- description
+PushScaleformMovieMethodParameterInt(2) --image_id
+PushScaleformMovieMethodParameterString("0") -- count_as_text
+EndScaleformMovieMethod()
+```
