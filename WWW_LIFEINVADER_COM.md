@@ -39,7 +39,7 @@ There are 4 types of items that can be generated.
 * Type 3: A line with text in the main content section
 
 ***
-####_Type 0: A information box in the left sidebar_
+#### Type 0: A information box in the left sidebar
 ```
 BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
 PushScaleformMovieMethodParameterInt(4) --data_slot_id
@@ -51,7 +51,7 @@ PushScaleformMovieMethodParameterString("0") -- count_as_text
 EndScaleformMovieMethod()
 ```
 ***
-####_Type 1: A message box in the main content section_
+#### Type 1: A message box in the main content section
 ```
 BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
 PushScaleformMovieMethodParameterInt(5) --data_slot_id
@@ -64,7 +64,7 @@ ScaleformMovieMethodAddParamBool(false) --is_message_clickable_or_not
 EndScaleformMovieMethod()
 ```
 ***
-####_Type 2: A friend box in the main content section_
+#### Type 2: A friend box in the main content section
 ```
 BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
 PushScaleformMovieMethodParameterInt(6) --data_slot_id
@@ -76,7 +76,7 @@ ScaleformMovieMethodAddParamBool(false) --is_box_clickable_or_not
 EndScaleformMovieMethod()
 ```
 ***
-####_Type 3: A line with text in the main content section_
+#### Type 3: A line with text in the main content section
 ```
 BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
 PushScaleformMovieMethodParameterInt(7) --data_slot_id
