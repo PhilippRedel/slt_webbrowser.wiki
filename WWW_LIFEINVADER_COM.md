@@ -21,12 +21,17 @@ ScaleformMovieMethodAddParamBool(true) --enable_stalking_button
 EndScaleformMovieMethod()
 ```
 
-### The data slot 1 is for setting the error message on the Lifeinvader error page.
-_**TODO**_
+#### The data slot 1 is for setting the error message on the Lifeinvader error page.
+```
+BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
+PushScaleformMovieMethodParameterInt(1) --data_slot_id (1 = error message on error page)
+PushScaleformMovieMethodParameterString("THIS IS THE ERROR MESSAGE") -- error_message
+EndScaleformMovieMethod()
+```
 
-### The data slots 2 and 3 are not used.
+#### The data slots 2 and 3 are not used.
 
-### The data slots >= 4 are used for displaying all the various other items on the page.
+#### The data slots >= 4 are used for displaying all the various other items on the page.
 There are 4 types of items that can be generated.
 * Type 0: A information box in the left sidebar
 * Type 1: A message box in the main content section
