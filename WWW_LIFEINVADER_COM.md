@@ -30,8 +30,8 @@ EndScaleformMovieMethod()
 ```
 ***
 #### The data slots 2 and 3 are not used.
-
-#### The data slots >= 4 are used for displaying all the various other items on the page.
+***
+#### The data slots >= 4 are used for displaying all the various other items on the page they get added to their specific location in the order the data slots are set.
 There are 4 types of items that can be generated.
 * Type 0: A information box in the left sidebar
 * Type 1: A message box in the main content section
@@ -39,13 +39,48 @@ There are 4 types of items that can be generated.
 * Type 3: A line with text in the main content section
 
 ***
+_#### Type 0: A information box in the left sidebar_
 ```
 BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
-PushScaleformMovieMethodParameterInt(4)
+PushScaleformMovieMethodParameterInt(4) --data_slot_id
 PushScaleformMovieMethodParameterInt(0) --item type as specified above
 PushScaleformMovieMethodParameterString("Family") -- Title
 PushScaleformMovieMethodParameterString("No family on Lifeinvader") -- description
 PushScaleformMovieMethodParameterInt(2) --image_id
 PushScaleformMovieMethodParameterString("0") -- count_as_text
+EndScaleformMovieMethod()
+```
+***
+_#### Type 1: A message box in the main content section_
+```
+BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
+PushScaleformMovieMethodParameterInt(5) --data_slot_id
+PushScaleformMovieMethodParameterInt(1) --item type as specified above
+PushScaleformMovieMethodParameterString("NAME") -- username
+PushScaleformMovieMethodParameterString("posted an update") -- small_text_below_username
+PushScaleformMovieMethodParameterString("MESSAGE") -- post_message_can_contain_newlines
+PushScaleformMovieMethodParameterInt(5) -- image_id
+ScaleformMovieMethodAddParamBool(false) --is_message_clickable_or_not
+EndScaleformMovieMethod()
+```
+***
+_#### Type 2: A friend box in the main content section_
+```
+BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
+PushScaleformMovieMethodParameterInt(6) --data_slot_id
+PushScaleformMovieMethodParameterInt(2) --item type as specified above
+PushScaleformMovieMethodParameterString("NAME") -- username
+PushScaleformMovieMethodParameterString("MESSAGE") -- post_message_can_contain_newlines
+PushScaleformMovieMethodParameterInt(5) -- image_id
+ScaleformMovieMethodAddParamBool(false) --is_box_clickable_or_not
+EndScaleformMovieMethod()
+```
+***
+_#### Type 3: A line with text in the main content section_
+```
+BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
+PushScaleformMovieMethodParameterInt(7) --data_slot_id
+PushScaleformMovieMethodParameterInt(3) --item type as specified above
+PushScaleformMovieMethodParameterString("MESSAGE") -- text_to_display
 EndScaleformMovieMethod()
 ```
