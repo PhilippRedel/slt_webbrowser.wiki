@@ -3,7 +3,7 @@
 
 There are three different areas on the website and all data is set with the "SET_DATA_SLOT" method.
 
-### The data slot 0 is for setting the profile information.
+#### The data slot 0 is for setting the profile information.
 ```
 BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
 PushScaleformMovieMethodParameterInt(0) --data_slot_id
@@ -20,7 +20,7 @@ ScaleformMovieMethodAddParamBool(true) --enable_friends_button
 ScaleformMovieMethodAddParamBool(true) --enable_stalking_button
 EndScaleformMovieMethod()
 ```
-
+***
 #### The data slot 1 is for setting the error message on the Lifeinvader error page.
 ```
 BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
@@ -28,7 +28,7 @@ PushScaleformMovieMethodParameterInt(1) --data_slot_id (1 = error message on err
 PushScaleformMovieMethodParameterString("THIS IS THE ERROR MESSAGE") -- error_message
 EndScaleformMovieMethod()
 ```
-
+***
 #### The data slots 2 and 3 are not used.
 
 #### The data slots >= 4 are used for displaying all the various other items on the page.
