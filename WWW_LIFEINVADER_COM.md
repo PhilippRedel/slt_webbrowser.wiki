@@ -1,5 +1,5 @@
 ## The Lifeinvader social media website
-![](https://sleeping-tears.xyz/gta_webbrowser/www_lifeinvader_com.png)
+![](https://sleeping-tears.xyz/gta_webbrowser/www_lifeinvader_com_description.png)
 
 There are three different areas on the website and all data is set with the "SET_DATA_SLOT" method.
 _**After data slots have been set the following scaleform function needs to be called or nothing is updated on the page:**_
@@ -27,6 +27,7 @@ EndScaleformMovieMethod()
 ```
 ***
 #### The data slot 1 is for setting the error message on the Lifeinvader error page.
+![](https://sleeping-tears.xyz/gta_webbrowser/www_lifeinvader_com_error.png)
 ```
 BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
 PushScaleformMovieMethodParameterInt(1) --data_slot_id (1 = error message on error page)
