@@ -2,7 +2,12 @@
 ![](https://sleeping-tears.xyz/gta_webbrowser/www_lifeinvader_com.png)
 
 There are three different areas on the website and all data is set with the "SET_DATA_SLOT" method.
-
+_**After data slots have been set the following scaleform function needs to be called or nothing is updated on the page:**_
+```
+BeginScaleformMovieMethod(scaleform, "UPDATE_TEXT")
+EndScaleformMovieMethod()
+```
+***
 #### The data slot 0 is for setting the profile information.
 ```
 BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
