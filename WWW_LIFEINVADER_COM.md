@@ -1,5 +1,5 @@
 ## The Lifeinvader social media website
-![](https://sleeping-tears.xyz/gta_webbrowser/www_lifeinvader_com_description.png)
+![](https://sleeping-tears.xyz/gta_webbrowser/www_lifeinvader_com.png)
 
 There are three different areas on the website and all data is set with the "SET_DATA_SLOT" method.
 _**After data slots have been set the following scaleform function needs to be called or nothing is updated on the page:**_
@@ -43,7 +43,7 @@ There are 4 types of items that can be generated.
 * Type 1: A message box in the main content section
 * Type 2: A friend box in the main content section
 * Type 3: A line with text in the main content section
-
+![](https://sleeping-tears.xyz/gta_webbrowser/www_lifeinvader_com_description.png)
 ***
 #### Type 0: A information box in the left sidebar
 ```
