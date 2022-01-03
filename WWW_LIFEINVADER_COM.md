@@ -3,8 +3,8 @@
 
 There are three different areas on the website and all data is set with the "SET_DATA_SLOT" method.
 
-### Area 1 | Top profile
-`
+### The data slot 0 is for setting the profile information.
+```
 BeginScaleformMovieMethod(scaleform, "SET_DATA_SLOT")
 PushScaleformMovieMethodParameterInt(0) --data_slot_id
 PushScaleformMovieMethodParameterString("Philipp Redel") -- username
@@ -19,6 +19,16 @@ ScaleformMovieMethodAddParamBool(false) --enable_photos_button
 ScaleformMovieMethodAddParamBool(true) --enable_friends_button
 ScaleformMovieMethodAddParamBool(true) --enable_stalking_button
 EndScaleformMovieMethod()
-`
-### Area 2 | Left sidebar
-### Area 3 | Main content
+```
+
+### The data slot 1 is for setting the error message on the Lifeinvader error page.
+_**TODO**_
+
+### The data slots 2 and 3 are not used.
+
+### The data slots >= 4 are used for displaying all the various other items on the page.
+There are 4 types of items that can be generated.
+* Item ID 0: A information box in the left sidebar
+* Item ID 1: A message box in the main content section
+* Item ID 2: A friend box in the main content section
+* Item ID 3: A line with text in the main content section
